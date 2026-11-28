@@ -17,10 +17,10 @@
   { "id": 16, "name": "Francisco Bmd", "number": 97, "position": "striker" },
   { "id": 17, "name": "Dani Grc", "number": 3, "position": "defender" },
   { "id": 18, "name": "Amir Blg", "number": 96, "position": "striker" },
-  { "id": 19, "name": "Florian Ndx", "number": 95, "position": "midfielder" },
+  { "id": 19, "name": "Florian Ndx", "number": 77, "position": "midfielder" },
   { "id": 20, "name": "Marius Srs", "number": 11, "position": "midfielder" },
-  { "id": 21, "name": "Adel Mln", "number": 87, "position": "striker" },
+  { "id": 21, "name": "Adel Mln", "number": 23, "position": "striker" },
   { "id": 22, "name": "Leo Mcl", "number": 85, "position": "midfielder" },
   { "id": 23, "name": "Marin Bbt", "number": 84, "position": "striker" },
-  { "id": 24, "name": "Simon Wrn", "number": 84, "position": "defender" }
+  { "id": 24, "name": "Simon Wrn", "number": 83, "position": "defender" }
 ]
