@@ -72,5 +72,11 @@
   { "id": 71, "matchId": 17, "type": "League", "goal": "Florian Ndx", "assist": "Adel Mln", "ag": false },
   { "id": 72, "matchId": 17, "type": "League", "goal": "Florian Ndx", "assist": "Adel Mln", "ag": false },
   { "id": 73, "matchId": 17, "type": "League", "goal": "Hugo Lcm", "assist": "Solo", "ag": false },
-  { "id": 74, "matchId": 17, "type": "League", "goal": "Leo Mcl", "assist": "Naël Lts", "ag": false }
+  { "id": 74, "matchId": 17, "type": "League", "goal": "Leo Mcl", "assist": "Naël Lts", "ag": false },
+  { "id": 75, "matchId": 18, "type": "League", "goal": "Leo Mcl", "assist": "Hugo Lcm", "ag": false },
+  { "id": 76, "matchId": 18, "type": "League", "goal": "Leo Mcl", "assist": "Solo", "ag": false },
+  { "id": 77, "matchId": 18, "type": "League", "goal": "Francisco Bmd", "assist": "Leo Mcl", "ag": false },
+  { "id": 78, "matchId": 18, "type": "League", "goal": "Francisco Bmd", "assist": "Leo Mcl", "ag": false },
+  { "id": 79, "matchId": 18, "type": "League", "goal": "Rayane Bsr", "assist": "Leo Mcl", "ag": false },
+  { "id": 80, "matchId": 18, "type": "League", "goal": "Hugo Lcm", "assist": "Solo", "ag": false }
 ]
