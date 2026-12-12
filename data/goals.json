@@ -78,5 +78,21 @@
   { "id": 77, "matchId": 18, "type": "League", "goal": "Francisco Bmd", "assist": "Leo Mcl", "ag": false },
   { "id": 78, "matchId": 18, "type": "League", "goal": "Francisco Bmd", "assist": "Leo Mcl", "ag": false },
   { "id": 79, "matchId": 18, "type": "League", "goal": "Rayane Bsr", "assist": "Leo Mcl", "ag": false },
-  { "id": 80, "matchId": 18, "type": "League", "goal": "Hugo Lcm", "assist": "Solo", "ag": false }
+  { "id": 80, "matchId": 18, "type": "League", "goal": "Hugo Lcm", "assist": "Solo", "ag": false },
+  { "id": 81, "matchId": 19, "type": "League", "goal": "Hugo Lcm", "assist": "Adel Mln", "ag": false },
+  { "id": 82, "matchId": 19, "type": "League", "goal": "Hugo Lcm", "assist": "Manuel Prn", "ag": false },
+  { "id": 83, "matchId": 19, "type": "League", "goal": "Hugo Lcm", "assist": "Leo Mcl", "ag": false },
+  { "id": 84, "matchId": 19, "type": "League", "goal": "Hugo Lcm", "assist": "Leo Mcl", "ag": false },
+  { "id": 85, "matchId": 19, "type": "League", "goal": "Hugo Lcm", "assist": "Leo Mcl", "ag": false },
+  { "id": 86, "matchId": 19, "type": "League", "goal": "Hugo Lcm", "assist": "Leo Mcl", "ag": false },
+  { "id": 87, "matchId": 19, "type": "League", "goal": "Adel Mln", "assist": "Hugo Lcm", "ag": false },
+  { "id": 88, "matchId": 19, "type": "League", "goal": "Adel Mln", "assist": "Hugo Lcm", "ag": false },
+  { "id": 89, "matchId": 19, "type": "League", "goal": "Adel Mln", "assist": "Hugo Lcm", "ag": false },
+  { "id": 90, "matchId": 19, "type": "League", "goal": "Adel Mln", "assist": "Alexandre Mdg", "ag": false },
+  { "id": 91, "matchId": 19, "type": "League", "goal": "Adel Mln", "assist": "Naël Lts", "ag": false },
+  { "id": 92, "matchId": 19, "type": "League", "goal": "Leo Mcl", "assist": "Hugo Lcm", "ag": false },
+  { "id": 93, "matchId": 19, "type": "League", "goal": "Leo Mcl", "assist": "Adel Mln", "ag": false },
+  { "id": 94, "matchId": 19, "type": "League", "goal": "Leo Mcl", "assist": "Adel Mln", "ag": false },
+  { "id": 95, "matchId": 19, "type": "League", "goal": "Octave Gvr", "assist": "Adel Mln", "ag": false },
+  { "id": 96, "matchId": 19, "type": "League", "goal": "Augustin Gsm", "assist": "Adel Mln", "ag": false }
 ]
