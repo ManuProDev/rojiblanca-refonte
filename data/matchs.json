@@ -160,5 +160,14 @@
     "result": "Win",
     "goals1": 7,
     "goals2": 0
+  },
+  {
+    "id": 19,
+    "team1": "Rojiblanca 7",
+    "team2": "Us Armada",
+    "type": "League",
+    "result": "Win",
+    "goals1": 16,
+    "goals2": 3
   }
 ]
