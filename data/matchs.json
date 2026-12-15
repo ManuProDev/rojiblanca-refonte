@@ -169,5 +169,14 @@
     "result": "Win",
     "goals1": 16,
     "goals2": 3
+  },
+  {
+    "id": 20,
+    "team1": "Rojiblanca 11",
+    "team2": "Kasas",
+    "type": "Cup",
+    "result": "Loss",
+    "goals1": 1,
+    "goals2": 3
   }
 ]
