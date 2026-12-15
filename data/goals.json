@@ -94,5 +94,6 @@
   { "id": 93, "matchId": 19, "type": "League", "goal": "Leo Mcl", "assist": "Adel Mln", "ag": false },
   { "id": 94, "matchId": 19, "type": "League", "goal": "Leo Mcl", "assist": "Adel Mln", "ag": false },
   { "id": 95, "matchId": 19, "type": "League", "goal": "Octave Gvr", "assist": "Adel Mln", "ag": false },
-  { "id": 96, "matchId": 19, "type": "League", "goal": "Augustin Gsm", "assist": "Adel Mln", "ag": false }
+  { "id": 96, "matchId": 19, "type": "League", "goal": "Augustin Gsm", "assist": "Adel Mln", "ag": false },
+  { "id": 97, "matchId": 20, "type": "Cup", "goal": "Marin Bbt", "assist": "Naël Lts", "ag": false }
 ]
