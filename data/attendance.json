@@ -2278,5 +2278,125 @@
     "matchId": 19,
     "player": "Simon Wrn",
     "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Alexandre Mdg",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Hugo Prd",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Sami Prk",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Manuel Prn",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Octave Gvr",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Hugo Frq",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Augustin Gsm",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Sophiane Mlh",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Alexis Mcl",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Hugo Lcm",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Bastien Lbc",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Hugo Prz",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Rayane Bsr",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Naël Lts",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Yacine Imn",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Francisco Bmd",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Dani Grc",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Amir Blg",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Florian Ndx",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Marius Srs",
+    "present": false
+  },
+  {
+    "matchId": 20,
+    "player": "Adel Mln",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Leo Mcl",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Marin Bbt",
+    "present": true
+  },
+  {
+    "matchId": 20,
+    "player": "Simon Wrn",
+    "present": false
   }
 ]
